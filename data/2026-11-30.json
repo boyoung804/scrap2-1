@@ -1,8 +1,39 @@
 {
  "date": "2026-11-30",
- "items": [],
- "printed_at": "2026-11-29T16:05:26+09:00",
+ "items": [
+  {
+   "id": "015-0005359572",
+   "title": "故명진 스님에 국민훈장 무궁화장",
+   "media": "한국경제",
+   "url": "https://www.hankyung.com/article/2026112972201",
+   "link": "https://n.news.naver.com/mnews/article/015/0005359572?sid=102",
+   "section": "지면",
+   "page": "A33면",
+   "pub": "2026-11-29T18:11+09:00"
+  },
+  {
+   "id": "032-0003485744",
+   "title": "“한국 불교 신뢰 높여”…고 명진 스님에 국민훈장 무궁화장 추서",
+   "media": "경향신문",
+   "url": "https://www.khan.co.kr/article/202611292007015",
+   "link": "https://n.news.naver.com/mnews/article/032/0003485744?sid=103",
+   "section": "지면",
+   "page": "A23면",
+   "pub": "2026-11-29T20:11+09:00"
+  },
+  {
+   "id": "025-0003568728",
+   "title": "콘텐트 가져다 쓰는 AI 기업들…한국선 돈 낼 필요 못 느낀다?",
+   "media": "중앙일보",
+   "url": "https://www.joongang.co.kr/article/25482934",
+   "link": "https://n.news.naver.com/mnews/article/025/0003568728?sid=103",
+   "section": "지면",
+   "page": "E5면",
+   "pub": "2026-11-30T00:11+09:00"
+  }
+ ],
+ "printed_at": "2026-11-30T01:11:46+09:00",
  "from": "2026-11-29T07:00:00+09:00",
  "to": "2026-11-30T07:00:00+09:00",
- "updated": "11-29 16:05"
+ "updated": "11-30 01:11"
 }
