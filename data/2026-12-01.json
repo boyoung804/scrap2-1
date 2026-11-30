@@ -1,8 +1,39 @@
 {
  "date": "2026-12-01",
- "items": [],
- "printed_at": "2026-11-30T12:43:19+09:00",
+ "items": [
+  {
+   "id": "023-0004012577",
+   "title": "국민체육진흥공단 신임 전무에 김정현 전 문체부 정책보좌관",
+   "media": "조선일보",
+   "url": "https://www.chosun.com/sports/sports_general/2026/11/30/GFBJZWJBOJHZVFCWR3XDDEW5XM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "link": "https://m.sports.naver.com/general/article/023/0004012577",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-11-30T18:32+09:00"
+  },
+  {
+   "id": "018-0006417769",
+   "title": "머무르 돌풍 속 음저협 공청회…창작자 82% \"AI 음악 등록 기준 시급\"",
+   "media": "이데일리",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03706406645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "link": "https://n.news.naver.com/mnews/article/018/0006417769?sid=103",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-11-30T18:32+09:00"
+  },
+  {
+   "id": "032-0003486008",
+   "title": "출판·영상업계 “강유정 문체장관 후보 지명 환영…현장 이해하는 전문...",
+   "media": "경향신문",
+   "url": "https://www.khan.co.kr/article/202611301921001",
+   "link": "https://n.news.naver.com/mnews/article/032/0003486008?sid=103",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-11-30T19:32+09:00"
+  }
+ ],
+ "printed_at": "2026-11-30T23:32:28+09:00",
  "from": "2026-11-30T07:00:00+09:00",
  "to": "2026-12-01T07:00:00+09:00",
- "updated": "11-30 12:43"
+ "updated": "11-30 23:32"
 }
