@@ -1,8 +1,39 @@
 {
  "date": "2026-12-05",
- "items": [],
- "printed_at": "2026-12-04T19:05:53+09:00",
+ "items": [
+  {
+   "id": "081-0003705923",
+   "title": "마포, 홍대 라이브클럽 ‘공연법’ 개선 요구",
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/04/20261204021001?wlog_tag3=naver",
+   "link": "https://n.news.naver.com/mnews/article/081/0003705923?sid=102",
+   "section": "지면",
+   "page": "21면",
+   "pub": "2026-12-04T06:00+09:00"
+  },
+  {
+   "id": "018-0006420003",
+   "title": "방한객 2000만명 돌파했지만…관광기금은 '2조' 빚더미",
+   "media": "이데일리",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01289046645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "link": "https://n.news.naver.com/mnews/article/018/0006420003?sid=103",
+   "section": "지면",
+   "page": "A22면",
+   "pub": "2026-12-04T07:00+09:00"
+  },
+  {
+   "id": "081-0003706191",
+   "title": "BPA, 북항 랜드마크 부지 ‘조건부 매각 의향’…돔 아레나 실타래 풀리...",
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/04/20261204500248?wlog_tag3=naver",
+   "link": "https://n.news.naver.com/mnews/article/081/0003706191?sid=102",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-04T18:00+09:00"
+  }
+ ],
+ "printed_at": "2026-12-05T04:00:03+09:00",
  "from": "2026-12-04T07:00:00+09:00",
  "to": "2026-12-05T07:00:00+09:00",
- "updated": "12-04 19:05"
+ "updated": "12-05 04:00"
 }
