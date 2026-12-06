@@ -1,8 +1,29 @@
 {
  "date": "2026-12-07",
- "items": [],
- "printed_at": "2026-12-06T09:28:35+09:00",
+ "items": [
+  {
+   "id": "014-0005614808",
+   "title": "전국 카지노 전공생 제주로… 제주관광대, 실무교육·채용상담 연계",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612061243470806",
+   "link": "https://n.news.naver.com/mnews/article/014/0005614808?sid=102",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-06T13:01+09:00"
+  },
+  {
+   "id": "081-0003706344",
+   "title": "FIFA “내년 2분기 회장선거”…시간만 낭비하고 퇴장하는 축구혁신위",
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/sport/soccer/2026/12/06/20261206500078?wlog_tag3=naver",
+   "link": "https://m.sports.naver.com/kfootball/article/081/0003706344",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-06T16:01+09:00"
+  }
+ ],
+ "printed_at": "2026-12-06T17:01:55+09:00",
  "from": "2026-12-06T07:00:00+09:00",
  "to": "2026-12-07T07:00:00+09:00",
- "updated": "12-06 09:28"
+ "updated": "12-06 17:01"
 }
