@@ -1,8 +1,29 @@
 {
  "date": "2026-12-08",
- "items": [],
- "printed_at": "2026-12-07T08:12:19+09:00",
+ "items": [
+  {
+   "id": "020-0003767857",
+   "title": "체육기금 사업비 역대 최대 1조8000억 원…내년 체육 예산의 97.8%",
+   "media": "동아일보",
+   "url": "https://www.donga.com/news/Sports/article/all/20261207/135154237/1",
+   "link": "https://m.sports.naver.com/general/article/020/0003767857",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-07T11:17+09:00"
+  },
+  {
+   "id": "015-0005362717",
+   "title": "관광객 2000만명 시대…2027년 숙박시설 투자, 어디서 기회 찾을까",
+   "media": "한국경제",
+   "url": "https://www.hankyung.com/article/202612073628O",
+   "link": "https://n.news.naver.com/mnews/article/015/0005362717?sid=101",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-07T12:17+09:00"
+  }
+ ],
+ "printed_at": "2026-12-07T13:17:33+09:00",
  "from": "2026-12-07T07:00:00+09:00",
  "to": "2026-12-08T07:00:00+09:00",
- "updated": "12-07 08:12"
+ "updated": "12-07 13:17"
 }
