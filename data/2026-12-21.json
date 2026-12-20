@@ -1,8 +1,19 @@
 {
  "date": "2026-12-21",
- "items": [],
- "printed_at": "2026-12-20T13:45:50+09:00",
+ "items": [
+  {
+   "id": "018-0006428274",
+   "title": "안동 외국인 방문 34만명 ‘36%↑’…전통문화에 체류형 관광 더했다",
+   "media": "이데일리",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01794166645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "link": "https://n.news.naver.com/mnews/article/018/0006428274?sid=100",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-20T17:27+09:00"
+  }
+ ],
+ "printed_at": "2026-12-20T19:27:17+09:00",
  "from": "2026-12-20T07:00:00+09:00",
  "to": "2026-12-21T07:00:00+09:00",
- "updated": "12-20 13:45"
+ "updated": "12-20 19:27"
 }
