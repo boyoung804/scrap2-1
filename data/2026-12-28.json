@@ -7,8 +7,8 @@
    "media": "한겨레",
    "url": "https://www.hani.co.kr/arti/culture/culture_general/1293777.html",
    "link": "https://n.news.naver.com/mnews/article/028/0002838648?sid=103",
-   "section": "온라인",
-   "page": "",
+   "section": "지면",
+   "page": "26면",
    "pub": "2026-12-27T08:49+09:00"
   },
   {
@@ -40,10 +40,20 @@
    "section": "온라인",
    "page": "",
    "pub": "2026-12-27T14:51+09:00"
+  },
+  {
+   "id": "015-0005370235",
+   "title": "[오동진의 영화 잡설] 문체부가 넷플릭스와 손잡는다면…",
+   "media": "한국경제",
+   "url": "https://www.hankyung.com/article/2026122741431",
+   "link": "https://n.news.naver.com/mnews/article/015/0005370235?sid=110",
+   "section": "지면",
+   "page": "A33면",
+   "pub": "2026-12-28T00:27+09:00"
   }
  ],
- "printed_at": "2026-12-27T23:56:14+09:00",
+ "printed_at": "2026-12-28T04:27:48+09:00",
  "from": "2026-12-27T07:00:00+09:00",
  "to": "2026-12-28T07:00:00+09:00",
- "updated": "12-27 23:56"
+ "updated": "12-28 04:27"
 }
