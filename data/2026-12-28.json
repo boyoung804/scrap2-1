@@ -1,8 +1,39 @@
 {
  "date": "2026-12-28",
- "items": [],
- "printed_at": "2026-12-27T07:28:59+09:00",
+ "items": [
+  {
+   "id": "028-0002838648",
+   "title": "예술의전당 전속 오케스트라 창단…청년 연주자에게 새 기회 될까",
+   "media": "한겨레",
+   "url": "https://www.hani.co.kr/arti/culture/culture_general/1293777.html",
+   "link": "https://n.news.naver.com/mnews/article/028/0002838648?sid=103",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-27T08:49+09:00"
+  },
+  {
+   "id": "008-0005460430",
+   "title": "4만석 돔구장, 매년 400억 든다…\"프로구단 없는 도시 안돼\"",
+   "media": "머니투데이",
+   "url": "https://www.mt.co.kr/culture/2026/12/27/2026122413132395641",
+   "link": "https://n.news.naver.com/mnews/article/008/0005460430?sid=103",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-27T08:49+09:00"
+  },
+  {
+   "id": "008-0005460451",
+   "title": "강유정 장관, 휴일에도 K컬처 현장 행보…예술인 자녀 챙겼다",
+   "media": "머니투데이",
+   "url": "https://www.mt.co.kr/culture/2026/12/27/2026122709293937717",
+   "link": "https://n.news.naver.com/mnews/article/008/0005460451?sid=103",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-27T09:50+09:00"
+  }
+ ],
+ "printed_at": "2026-12-27T10:49:39+09:00",
  "from": "2026-12-27T07:00:00+09:00",
  "to": "2026-12-28T07:00:00+09:00",
- "updated": "12-27 07:28"
+ "updated": "12-27 10:49"
 }
