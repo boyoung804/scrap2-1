@@ -2,6 +2,16 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "015-0005370235",
+   "title": "[오동진의 영화 잡설] 문체부가 넷플릭스와 손잡는다면…",
+   "media": "한국경제",
+   "url": "https://www.hankyung.com/article/2026122741431",
+   "link": "https://n.news.naver.com/mnews/article/015/0005370235?sid=110",
+   "section": "지면",
+   "page": "A33면",
+   "pub": "2026-12-28T06:03+09:00"
+  },
+  {
    "id": "014-0005625142",
    "title": "국민 3명 중 2명 문화예술행사 직접 봤다…현장 관람률 2020년 이후 최고",
    "media": "파이낸셜뉴스",
@@ -27,8 +37,8 @@
    "media": "머니투데이",
    "url": "https://www.mt.co.kr/culture/2026/12/28/2026122809180062105",
    "link": "https://n.news.naver.com/mnews/article/008/0005460744?sid=103",
-   "section": "온라인",
-   "page": "",
+   "section": "지면",
+   "page": "25면",
    "pub": "2026-12-28T10:56+09:00"
   },
   {
@@ -60,10 +70,30 @@
    "section": "지면",
    "page": "28면",
    "pub": "2026-12-28T18:29+09:00"
+  },
+  {
+   "id": "022-0004186436",
+   "title": "문화예술 관람률 67%… 영화가 끌어올렸다",
+   "media": "세계일보",
+   "url": "https://www.segye.com/newsView/20261228512473?OutUrl=naver",
+   "link": "https://n.news.naver.com/mnews/article/022/0004186436?sid=103",
+   "section": "지면",
+   "page": "A22면",
+   "pub": "2026-12-28T21:03+09:00"
+  },
+  {
+   "id": "032-0003491751",
+   "title": "허윤철 인터넷신문협회 사무총장 ‘언론진흥 유공’ 문체부 장관 표창",
+   "media": "경향신문",
+   "url": "https://www.khan.co.kr/article/202612282027015",
+   "link": "https://n.news.naver.com/mnews/article/032/0003491751?sid=102",
+   "section": "지면",
+   "page": "A25면",
+   "pub": "2026-12-28T21:03+09:00"
   }
  ],
- "printed_at": "2026-12-28T19:29:11+09:00",
+ "printed_at": "2026-12-29T06:03:59+09:00",
  "from": "2026-12-28T07:00:00+09:00",
  "to": "2026-12-29T07:00:00+09:00",
- "updated": "12-28 19:29"
+ "updated": "12-29 06:03"
 }
