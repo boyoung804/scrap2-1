@@ -1,8 +1,59 @@
 {
  "date": "2026-12-30",
- "items": [],
- "printed_at": "2026-12-29T12:37:40+09:00",
+ "items": [
+  {
+   "id": "030-0003501898",
+   "title": "문체부 한중 FTA 후속 협력 위한 TF 시동…콘텐츠·관광 성장동력 찾는...",
+   "media": "전자신문",
+   "url": "https://www.etnews.com/20261229000356",
+   "link": "https://n.news.naver.com/mnews/article/030/0003501898?sid=105",
+   "section": "지면",
+   "page": "8면",
+   "pub": "2026-12-29T15:39+09:00"
+  },
+  {
+   "id": "009-0005784252",
+   "title": "정부, 韓中 문화교류 확대 시동",
+   "media": "매일경제",
+   "url": "https://www.mk.co.kr/article/12245227",
+   "link": "https://n.news.naver.com/mnews/article/009/0005784252?sid=103",
+   "section": "지면",
+   "page": "A31면",
+   "pub": "2026-12-29T17:39+09:00"
+  },
+  {
+   "id": "028-0002839117",
+   "title": "국민 58% 북한에 비우호적…역대 최고",
+   "media": "한겨레",
+   "url": "https://www.hani.co.kr/arti/culture/culture_general/1294238.html",
+   "link": "https://n.news.naver.com/mnews/article/028/0002839117?sid=103",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-29T19:39+09:00"
+  },
+  {
+   "id": "018-0006432465",
+   "title": "결혼할 사람 고를 때 ‘이것’부터…역대 최고치 찍었다",
+   "media": "이데일리",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=05280806645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "link": "https://n.news.naver.com/mnews/article/018/0006432465?sid=102",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-29T19:41+09:00"
+  },
+  {
+   "id": "022-0004186693",
+   "title": "먹고살기 점점 더 팍팍해졌다… 10명 중 6명 “중산층보다 아래” [뉴스...",
+   "media": "세계일보",
+   "url": "https://www.segye.com/newsView/20261229514791?OutUrl=naver",
+   "link": "https://n.news.naver.com/mnews/article/022/0004186693?sid=103",
+   "section": "지면",
+   "page": "A2면",
+   "pub": "2026-12-29T20:02+09:00"
+  }
+ ],
+ "printed_at": "2026-12-29T20:39:21+09:00",
  "from": "2026-12-29T07:00:00+09:00",
  "to": "2026-12-30T07:00:00+09:00",
- "updated": "12-29 12:37"
+ "updated": "12-29 20:39"
 }
