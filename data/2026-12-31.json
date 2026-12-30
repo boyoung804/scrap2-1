@@ -2,6 +2,16 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "005-0001894200",
+   "title": "K콘텐츠 중국 진출 위한 ‘한중 문화로 가까이 TF’ 출범",
+   "media": "국민일보",
+   "url": "https://www.kmib.co.kr/article/20261229501857",
+   "link": "https://n.news.naver.com/mnews/article/005/0001894200?sid=103",
+   "section": "지면",
+   "page": "27면",
+   "pub": "2026-12-30T06:27+09:00"
+  },
+  {
    "id": "032-0003492073",
    "title": "[단독]근거도 없이 “내부고발했지?”···‘직장 내 괴롭힘 의혹’ KB...",
    "media": "경향신문",
@@ -22,6 +32,16 @@
    "pub": "2026-12-30T09:01+09:00"
   },
   {
+   "id": "030-0003502114",
+   "title": "불법사이트 차단 반년…이용자 74% “끊거나 줄였다”",
+   "media": "전자신문",
+   "url": "https://www.etnews.com/20261230000062",
+   "link": "https://n.news.naver.com/mnews/article/030/0003502114?sid=105",
+   "section": "지면",
+   "page": "8면",
+   "pub": "2026-12-30T09:27+09:00"
+  },
+  {
    "id": "008-0005461994",
    "title": "강유정 장관, 영화인과 독립영화 관람…\"청년이 K영화 뿌리\"",
    "media": "머니투데이",
@@ -40,10 +60,40 @@
    "section": "온라인",
    "page": "",
    "pub": "2026-12-30T15:36+09:00"
+  },
+  {
+   "id": "014-0005626809",
+   "title": "AI 부정행위 막아라… 서울시, 공무원 채용 면접 강화",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612301806106418",
+   "link": "https://n.news.naver.com/mnews/article/014/0005626809?sid=102",
+   "section": "지면",
+   "page": "26면",
+   "pub": "2026-12-30T18:27+09:00"
+  },
+  {
+   "id": "022-0004187035",
+   "title": "“모두의 일상을 이롭게”… 공공디자인 확대",
+   "media": "세계일보",
+   "url": "https://www.segye.com/newsView/20261230513604?OutUrl=naver",
+   "link": "https://n.news.naver.com/mnews/article/022/0004187035?sid=103",
+   "section": "지면",
+   "page": "A22면",
+   "pub": "2026-12-30T21:27+09:00"
+  },
+  {
+   "id": "018-0006433081",
+   "title": "\"AI 음악업체 징수규정 신설해 음악인들 권익보호 앞장설 것\"",
+   "media": "이데일리",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01512086645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "link": "https://n.news.naver.com/mnews/article/018/0006433081?sid=103",
+   "section": "지면",
+   "page": "A22면",
+   "pub": "2026-12-31T06:01+09:00"
   }
  ],
- "printed_at": "2026-12-31T00:14:24+09:00",
+ "printed_at": "2026-12-31T06:27:20+09:00",
  "from": "2026-12-30T07:00:00+09:00",
  "to": "2026-12-31T07:00:00+09:00",
- "updated": "12-31 00:14"
+ "updated": "12-31 06:27"
 }
