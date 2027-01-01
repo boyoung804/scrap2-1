@@ -1,8 +1,59 @@
 {
  "date": "2027-01-02",
- "items": [],
- "printed_at": "2027-01-01T07:19:45+09:00",
+ "items": [
+  {
+   "id": "032-0003492621",
+   "title": "2027년 황금연휴 10번의 기회…미리미리 ‘찜’하자",
+   "media": "경향신문",
+   "url": "https://www.khan.co.kr/article/202701011000005",
+   "link": "https://n.news.naver.com/mnews/article/032/0003492621?sid=103",
+   "section": "지면",
+   "page": "A19면",
+   "pub": "2027-01-01T10:55+09:00"
+  },
+  {
+   "id": "032-0003492635",
+   "title": "강유정 문체부 장관 신년사 “‘대체불가 문화강국’으로 나아가겠다”",
+   "media": "경향신문",
+   "url": "https://www.khan.co.kr/article/202701011057001",
+   "link": "https://n.news.naver.com/mnews/article/032/0003492635?sid=103",
+   "section": "온라인",
+   "page": "",
+   "pub": "2027-01-01T10:57+09:00"
+  },
+  {
+   "id": "011-0004698670",
+   "title": "1000만 관중 시대, ‘날씨 변수’ 지운다…부산·인천 돔구장 건립으로...",
+   "media": "서울경제",
+   "url": "https://www.sedaily.com/article/20133204?ref=naver",
+   "link": "https://m.sports.naver.com/general/article/011/0004698670",
+   "section": "온라인",
+   "page": "",
+   "pub": "2027-01-01T11:01+09:00"
+  },
+  {
+   "id": "032-0003492649",
+   "title": "전북교육청, 예술 위탁학교 첫 도입···학생예술동아리 438팀 지원",
+   "media": "경향신문",
+   "url": "https://www.khan.co.kr/article/202701011130001",
+   "link": "https://n.news.naver.com/mnews/article/032/0003492649?sid=102",
+   "section": "온라인",
+   "page": "",
+   "pub": "2027-01-01T11:30+09:00"
+  },
+  {
+   "id": "022-0004187458",
+   "title": "“사람을 먼저 생각하는 문화 정책으로…” 강유정 문체부 장관 신년사",
+   "media": "세계일보",
+   "url": "https://www.segye.com/newsView/20270101504996?OutUrl=naver",
+   "link": "https://n.news.naver.com/mnews/article/022/0004187458?sid=103",
+   "section": "온라인",
+   "page": "",
+   "pub": "2027-01-01T11:31+09:00"
+  }
+ ],
+ "printed_at": "2027-01-01T11:55:45+09:00",
  "from": "2027-01-01T07:00:00+09:00",
  "to": "2027-01-02T07:00:00+09:00",
- "updated": "01-01 07:19"
+ "updated": "01-01 11:55"
 }
